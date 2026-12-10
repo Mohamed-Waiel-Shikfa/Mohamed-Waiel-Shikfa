@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "metric": "github_authored_commits_on_default_branch",
-  "measured_at": "2026-12-08T14:48:24+00:00",
+  "measured_at": "2026-12-10T18:36:40+00:00",
   "repos": {
     "15316-Notes": {
       "head_sha": "6b0afb0dcfc966cb53f8ca4a4d6adb0580e8729c",
@@ -39,9 +39,9 @@
       "commits": 4
     },
     "Intermag_2027_Digest": {
-      "head_sha": "57685b4d868833fe88114eceb7f09239bab1888e",
-      "pushed_at": "2026-12-07T17:48:08Z",
-      "commits": 4
+      "head_sha": "b349debc6a7fd499915ab9dd1bb3ab625b506aba",
+      "pushed_at": "2026-12-10T09:30:29Z",
+      "commits": 7
     },
     "LifelinesS25": {
       "head_sha": "c31484cf46bbb0d80ea395d53bd68d4b404ba370",
@@ -54,9 +54,9 @@
       "commits": 13
     },
     "Modular_Multi_UAV_Systems": {
-      "head_sha": "aac8c5af4ab70aae4709701c1176bcdcb58a7b98",
-      "pushed_at": "2026-12-08T13:44:45Z",
-      "commits": 2
+      "head_sha": "7274cb7b62cacb7df6cee43579497f37ab229e6c",
+      "pushed_at": "2026-12-09T01:57:30Z",
+      "commits": 4
     },
     "Mohamed-Waiel-Shikfa": {
       "head_sha": "266cda86d22e9b95e28fb098c2ac8e3722cacb18",

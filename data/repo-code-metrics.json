@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "metric": "filtered_nonblank_noncomment_source_lines",
-  "measured_at": "2026-12-08T14:48:15+00:00",
+  "measured_at": "2026-12-10T18:36:28+00:00",
   "tool": {
     "name": "cloc",
     "version": "2.06"
@@ -369,27 +369,27 @@
       "pushed_at": "2026-04-26T09:28:49Z"
     },
     "Intermag_2027_Digest": {
-      "head_sha": "57685b4d868833fe88114eceb7f09239bab1888e",
+      "head_sha": "b349debc6a7fd499915ab9dd1bb3ab625b506aba",
       "default_branch": "main",
       "is_fork": false,
       "generated_head": false,
-      "measured_at": "2026-12-08T14:48:15+00:00",
-      "archive_sha256": "98709917d0e6b2575e7087705b045e086b720206e62bb5858df3ea0288fb6043",
-      "source_lines": 1937,
-      "comment_lines": 152,
-      "blank_lines": 477,
+      "measured_at": "2026-12-10T18:36:28+00:00",
+      "archive_sha256": "9d547c09c4b41f43fa58e7015317166f41ded436ca04f04d5025e856641109e1",
+      "source_lines": 1945,
+      "comment_lines": 155,
+      "blank_lines": 478,
       "source_files": 18,
       "languages": {
         "TeX": {
           "files": 14,
-          "source_lines": 1197
+          "source_lines": 1205
         },
         "Python": {
           "files": 4,
           "source_lines": 740
         }
       },
-      "pushed_at": "2026-12-07T17:48:08Z"
+      "pushed_at": "2026-12-10T09:30:29Z"
     },
     "LifelinesS25": {
       "head_sha": "c31484cf46bbb0d80ea395d53bd68d4b404ba370",
@@ -442,20 +442,20 @@
       "pushed_at": "2026-04-26T09:28:02Z"
     },
     "Modular_Multi_UAV_Systems": {
-      "head_sha": "aac8c5af4ab70aae4709701c1176bcdcb58a7b98",
+      "head_sha": "7274cb7b62cacb7df6cee43579497f37ab229e6c",
       "default_branch": "main",
       "is_fork": false,
       "generated_head": false,
-      "measured_at": "2026-12-08T14:48:15+00:00",
-      "archive_sha256": "cb87ab10c6706ccbfccef0670e2fd151b27acc0db2568cd7332f957ad70eb53c",
-      "source_lines": 23210,
-      "comment_lines": 4348,
-      "blank_lines": 2731,
+      "measured_at": "2026-12-10T18:36:28+00:00",
+      "archive_sha256": "5027e9042c10cf800b66ee1b5034d637e51eab1d722717373e3d90695ccb843d",
+      "source_lines": 23231,
+      "comment_lines": 4362,
+      "blank_lines": 2737,
       "source_files": 213,
       "languages": {
         "Python": {
           "files": 130,
-          "source_lines": 17125
+          "source_lines": 17144
         },
         "JavaScript": {
           "files": 4,
@@ -463,7 +463,7 @@
         },
         "YAML": {
           "files": 66,
-          "source_lines": 1134
+          "source_lines": 1136
         },
         "CSS": {
           "files": 4,
@@ -486,7 +486,7 @@
           "source_lines": 3
         }
       },
-      "pushed_at": "2026-12-08T13:44:45Z"
+      "pushed_at": "2026-12-09T01:57:30Z"
     },
     "Mohamed-Waiel-Shikfa": {
       "head_sha": "266cda86d22e9b95e28fb098c2ac8e3722cacb18",
