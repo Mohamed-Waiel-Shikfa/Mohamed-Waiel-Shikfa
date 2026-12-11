@@ -1,25 +1,30 @@
 {
-  "snapshot_at": "2026-12-10T18:36:04+00:00",
+  "snapshot_at": "2026-12-11T19:53:24+00:00",
   "repos": [
+    {
+      "name": "magsim",
+      "language": "Python",
+      "pushed_at": "2026-12-11T17:15:12Z"
+    },
+    {
+      "name": "epm-review",
+      "language": "TeX",
+      "pushed_at": "2026-12-11T16:42:31Z"
+    },
     {
       "name": "Intermag_2027_Digest",
       "language": "TeX",
-      "pushed_at": "2026-12-10T09:30:29Z"
+      "pushed_at": "2026-12-11T16:42:26Z"
+    },
+    {
+      "name": "Dim3",
+      "language": "Jupyter Notebook",
+      "pushed_at": "2026-12-11T16:23:44Z"
     },
     {
       "name": "Modular_Multi_UAV_Systems",
       "language": "Python",
       "pushed_at": "2026-12-09T01:57:30Z"
-    },
-    {
-      "name": "epm-review",
-      "language": "TeX",
-      "pushed_at": "2026-11-13T22:29:57Z"
-    },
-    {
-      "name": "magsim",
-      "language": "Python",
-      "pushed_at": "2026-11-13T22:29:43Z"
     },
     {
       "name": "Active_Vertical_Perception_System_UGV",
@@ -30,11 +35,6 @@
       "name": "r36s_handheld_console",
       "language": "Python",
       "pushed_at": "2026-11-13T20:16:33Z"
-    },
-    {
-      "name": "Dim3",
-      "language": "Jupyter Notebook",
-      "pushed_at": "2026-05-05T17:55:23Z"
     },
     {
       "name": "Integration_And_Approximation_notes",

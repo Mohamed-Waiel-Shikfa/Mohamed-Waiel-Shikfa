@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "metric": "github_authored_commits_on_default_branch",
-  "measured_at": "2026-12-10T18:36:40+00:00",
+  "measured_at": "2026-12-11T19:54:15+00:00",
   "repos": {
     "15316-Notes": {
       "head_sha": "6b0afb0dcfc966cb53f8ca4a4d6adb0580e8729c",
@@ -19,8 +19,8 @@
       "commits": 7
     },
     "Dim3": {
-      "head_sha": "207386f6e5944197b3d9435590efdb4633a201a9",
-      "pushed_at": "2026-05-05T17:55:23Z",
+      "head_sha": "bba1a34d528f1caa830342979464161fbdc28725",
+      "pushed_at": "2026-12-11T16:23:44Z",
       "commits": 41
     },
     "Edge-project": {
@@ -39,9 +39,9 @@
       "commits": 4
     },
     "Intermag_2027_Digest": {
-      "head_sha": "b349debc6a7fd499915ab9dd1bb3ab625b506aba",
-      "pushed_at": "2026-12-10T09:30:29Z",
-      "commits": 7
+      "head_sha": "c45f76845207d09d168ca7e80907a098846e4e64",
+      "pushed_at": "2026-12-11T16:42:26Z",
+      "commits": 1
     },
     "LifelinesS25": {
       "head_sha": "c31484cf46bbb0d80ea395d53bd68d4b404ba370",
@@ -104,8 +104,8 @@
       "commits": 36
     },
     "epm-review": {
-      "head_sha": "136f4e69eb5ef4830f571ca2c96a222dc3031bd5",
-      "pushed_at": "2026-11-13T22:29:57Z",
+      "head_sha": "3169e77720657dba0c2c0e7daa87476791c2ae5a",
+      "pushed_at": "2026-12-11T16:42:31Z",
       "commits": 1
     },
     "gym-pybullet-drones": {
@@ -114,8 +114,8 @@
       "commits": 1
     },
     "magsim": {
-      "head_sha": "1f0787cfe133cf89767b9564fd04660da9c60551",
-      "pushed_at": "2026-11-13T22:29:43Z",
+      "head_sha": "b87e855a7c411ab7fca3b52a7bb924364b954d72",
+      "pushed_at": "2026-12-11T17:15:12Z",
       "commits": 1
     },
     "matrices-notes": {

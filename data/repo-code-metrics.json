@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "metric": "filtered_nonblank_noncomment_source_lines",
-  "measured_at": "2026-12-10T18:36:28+00:00",
+  "measured_at": "2026-12-11T19:54:00+00:00",
   "tool": {
     "name": "cloc",
     "version": "2.06"
@@ -285,12 +285,12 @@
       "pushed_at": "2024-11-02T19:23:46Z"
     },
     "Dim3": {
-      "head_sha": "207386f6e5944197b3d9435590efdb4633a201a9",
+      "head_sha": "bba1a34d528f1caa830342979464161fbdc28725",
       "default_branch": "main",
       "is_fork": false,
       "generated_head": false,
-      "measured_at": "2026-11-20T11:57:02+00:00",
-      "archive_sha256": "3ab1d889812bef03badca93d492a195c59cc08e80149be59175c5e15a39441ed",
+      "measured_at": "2026-12-11T19:54:00+00:00",
+      "archive_sha256": "8ac35ea9bf1bfdfc9a67d78798c5287712d7a3a9ce3cf4ec050828c661963d71",
       "source_lines": 7336,
       "comment_lines": 402,
       "blank_lines": 1158,
@@ -309,7 +309,7 @@
           "source_lines": 1479
         }
       },
-      "pushed_at": "2026-05-05T17:55:23Z"
+      "pushed_at": "2026-12-11T16:23:44Z"
     },
     "Edge-project": {
       "head_sha": "aa80ba954a039b9da8df89147d0e715ea4f95c44",
@@ -369,27 +369,23 @@
       "pushed_at": "2026-04-26T09:28:49Z"
     },
     "Intermag_2027_Digest": {
-      "head_sha": "b349debc6a7fd499915ab9dd1bb3ab625b506aba",
+      "head_sha": "c45f76845207d09d168ca7e80907a098846e4e64",
       "default_branch": "main",
       "is_fork": false,
       "generated_head": false,
-      "measured_at": "2026-12-10T18:36:28+00:00",
-      "archive_sha256": "9d547c09c4b41f43fa58e7015317166f41ded436ca04f04d5025e856641109e1",
-      "source_lines": 1945,
-      "comment_lines": 155,
-      "blank_lines": 478,
-      "source_files": 18,
+      "measured_at": "2026-12-11T19:53:46+00:00",
+      "archive_sha256": "d3908b6e5c45a47020cf02f50571840952a4fcdb10288b3916515613b78fade8",
+      "source_lines": 176,
+      "comment_lines": 6,
+      "blank_lines": 27,
+      "source_files": 3,
       "languages": {
         "TeX": {
-          "files": 14,
-          "source_lines": 1205
-        },
-        "Python": {
-          "files": 4,
-          "source_lines": 740
+          "files": 3,
+          "source_lines": 176
         }
       },
-      "pushed_at": "2026-12-10T09:30:29Z"
+      "pushed_at": "2026-12-11T16:42:26Z"
     },
     "LifelinesS25": {
       "head_sha": "c31484cf46bbb0d80ea395d53bd68d4b404ba370",
@@ -696,31 +692,23 @@
       "pushed_at": "2025-04-06T20:35:45Z"
     },
     "epm-review": {
-      "head_sha": "136f4e69eb5ef4830f571ca2c96a222dc3031bd5",
+      "head_sha": "3169e77720657dba0c2c0e7daa87476791c2ae5a",
       "default_branch": "main",
       "is_fork": false,
       "generated_head": false,
-      "measured_at": "2026-11-20T11:56:48+00:00",
-      "archive_sha256": "1ead1e6b6be9979d0da356211322aeda105ef825b94734d784baf0300aaba405",
-      "source_lines": 4780,
-      "comment_lines": 72,
-      "blank_lines": 661,
-      "source_files": 45,
+      "measured_at": "2026-12-11T19:53:46+00:00",
+      "archive_sha256": "ae5092f4ca40b9e28b798c355b84a1db45fecb161f233ff576783f34b1a9e8bd",
+      "source_lines": 4587,
+      "comment_lines": 57,
+      "blank_lines": 645,
+      "source_files": 42,
       "languages": {
         "TeX": {
           "files": 42,
           "source_lines": 4587
-        },
-        "Python": {
-          "files": 2,
-          "source_lines": 175
-        },
-        "make": {
-          "files": 1,
-          "source_lines": 18
         }
       },
-      "pushed_at": "2026-11-13T22:29:57Z"
+      "pushed_at": "2026-12-11T16:42:31Z"
     },
     "gym-pybullet-drones": {
       "head_sha": "88d5a503079aa21ca7217713e12bdd4e515516c5",
@@ -758,24 +746,24 @@
       "pushed_at": "2026-10-31T20:11:58Z"
     },
     "magsim": {
-      "head_sha": "1f0787cfe133cf89767b9564fd04660da9c60551",
+      "head_sha": "b87e855a7c411ab7fca3b52a7bb924364b954d72",
       "default_branch": "main",
       "is_fork": false,
       "generated_head": false,
-      "measured_at": "2026-11-20T11:56:48+00:00",
-      "archive_sha256": "fe3add59612c265b2864cabd99c9cb1ef73bdcdcf861360faaffde7e6704e8b8",
-      "source_lines": 11512,
-      "comment_lines": 1976,
-      "blank_lines": 2140,
+      "measured_at": "2026-12-11T19:53:46+00:00",
+      "archive_sha256": "c7847afe0e0db17610745d59779c56351b57c0ec53c498074d4114f197424e12",
+      "source_lines": 11472,
+      "comment_lines": 1968,
+      "blank_lines": 2129,
       "source_files": 76,
       "languages": {
         "Python": {
           "files": 59,
-          "source_lines": 10668
+          "source_lines": 10630
         },
         "YAML": {
           "files": 14,
-          "source_lines": 431
+          "source_lines": 429
         },
         "TeX": {
           "files": 1,
@@ -786,7 +774,7 @@
           "source_lines": 46
         }
       },
-      "pushed_at": "2026-11-13T22:29:43Z"
+      "pushed_at": "2026-12-11T17:15:12Z"
     },
     "matrices-notes": {
       "head_sha": "ec709317362e8e5a07d8ad58e4e98afdf0fef9ef",
